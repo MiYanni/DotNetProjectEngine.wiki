@@ -17,3 +17,4 @@ $ProgressPreference = 'SilentlyContinue'
 #### Related
 - [CPS](https://devdiv.visualstudio.com/DevDiv/_git/CPS)
 - [VS](https://devdiv.visualstudio.com/DevDiv/_git/VS)
+- [VSProjectSystem](https://github.com/microsoft/VSProjectSystem)
