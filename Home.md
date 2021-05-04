@@ -19,3 +19,7 @@ $ProgressPreference = 'SilentlyContinue'
 - [VS](https://devdiv.visualstudio.com/DevDiv/_git/VS)
 - [VSProjectSystem (CPS Docs)](https://github.com/microsoft/VSProjectSystem)
 - [visualstudio-docs](https://github.com/MicrosoftDocs/visualstudio-docs)
+
+#### Other
+- [msbuild-language-service](https://github.com/dotnet/msbuild-language-service)
+- [ProjFileTools](https://github.com/dotnet/ProjFileTools)
